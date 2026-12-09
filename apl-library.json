@@ -1,20 +1,20 @@
 {
-  "name": "wadllib",
-  "package": "wadllib",
-  "version": "1.0.0",
-  "title": "مكتبة wadllib — مكتبة wadllib للغة APL للغة APL",
-  "description": "مكتبة wadllib للغة APL. كلمات عربية للغة APL تلف حزمة wadllib.",
-  "entry": "wadllib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wadllib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wadllib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wadllib"
+ "name": "wadllib",
+ "package": "wadllib",
+ "version": "1.0.0",
+ "title": "مكتبة wadllib للغة APL",
+ "description": "مكتبة wadllib للغة APL. كلمات عربية للغة APL تلف حزمة wadllib.",
+ "entry": "wadllib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wadllib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wadllib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wadllib"
 }
