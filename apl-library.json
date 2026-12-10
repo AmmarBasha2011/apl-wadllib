@@ -3,7 +3,7 @@
  "package": "wadllib",
  "version": "1.0.0",
  "title": "مكتبة wadllib للغة APL",
- "description": "مكتبة wadllib للغة APL. كلمات عربية للغة APL تلف حزمة wadllib.",
+ "description": "التنقّل في موارد HTTP عبر ملفات WADL بأسماء عربية: الموارد والوسائط.",
  "entry": "wadllib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
