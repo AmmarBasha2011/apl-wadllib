@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة wadllib للغة APL
 
 مكتبة wadllib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wadllib`.
